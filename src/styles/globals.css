@@ -1,0 +1,14 @@
+/* src/styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small app-specific tokens */
+:root {
+  --container-max: 1100px;
+}
+
+/* page container helper */
+.container {
+  max-width: var(--container-max);
+}

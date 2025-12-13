@@ -1,0 +1,7 @@
+[
+  { "id": 1, "type": "h1", "content": "Your Subject Here" },
+  { "id": 2, "type": "p", "content": "Hello Ma'am/Sir," },
+  { "id": 3, "type": "p", "content": "This is the first paragraph of the email." },
+  { "id": 4, "type": "ul", "items": ["Point one", "Point two"] },
+  { "id": 5, "type": "p", "content": "CTA connection paragraph" }
+]
