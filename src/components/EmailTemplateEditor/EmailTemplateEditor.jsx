@@ -14,7 +14,7 @@ export default function EmailTemplateEditor({
   initialBlocks = [],
   fetchUrl = "/api/blocks",
 }) {
-  const DEFAULT_LOGO = "https://coming-soon-wine-ten.vercel.app//fulllogo.png";
+  const DEFAULT_LOGO = "./Oryvia.svg";
   const { blocks: fetchedBlocks, loading, refresh } = useFetchBlocks(fetchUrl);
   const [blocks, setBlocks] = useState(
     initialBlocks.length ? initialBlocks : fetchedBlocks

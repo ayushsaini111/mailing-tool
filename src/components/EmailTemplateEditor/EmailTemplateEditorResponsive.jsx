@@ -50,7 +50,7 @@ export default function EmailTemplateEditorResponsive(props) {
   useEffect(() => setMounted(true), []);
 
   // local mobile editor states (also declared unconditionally)
-  const DEFAULT_LOGO = "https://coming-soon-wine-ten.vercel.app//fulllogo.png";
+  const DEFAULT_LOGO = "./Oryvia.svg";
   const [blocks, setBlocks] = useState(initialBlocks.length ? initialBlocks : fetchedBlocks);
   const [logoUrl, setLogoUrl] = useState(DEFAULT_LOGO);
   const [footerNote, setFooterNote] = useState("");
