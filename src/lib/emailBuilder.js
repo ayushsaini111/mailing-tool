@@ -11,7 +11,7 @@ export function escapeHtml(s = "") {
  * - logoUrl: url string
  * - footerNote: string
  */
-export function buildHtml({ blocks = [], logoUrl = "./Oryvia.svg", footerNote = "" } = {}) {
+export function buildHtml({ blocks = [], logoUrl = "https://coming-soon-wine-ten.vercel.app/fulllogo.png", footerNote = "" } = {}) {
   // NOTE: email clients often ignore external fonts; keep fallback stack.
   // Responsive rules + CTA behavior for small screens
   const previewCss = `
@@ -94,7 +94,7 @@ export function buildHtml({ blocks = [], logoUrl = "./Oryvia.svg", footerNote = 
   <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%">
     <tr>
       <td align="center" style="padding:20px 0;">
-        <img src="${escapeHtml(logoUrl)}" alt="Oryvia Logo" width="200" style="display:block;margin:0 auto 0 auto;max-width:100%;height:auto;" />
+        <img src="https://coming-soon-wine-ten.vercel.app/fulllogo.png" alt="Oryvia Logo" width="200" style="display:block;margin:0 auto 0 auto;max-width:100%;height:auto;" />
       </td>
     </tr>
 
